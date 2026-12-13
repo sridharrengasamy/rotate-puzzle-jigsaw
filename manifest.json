@@ -3,7 +3,7 @@
   "levels": [
     {
       "levelNumber": 1,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (1).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level1.jpg",
       "gridColumns": 1,
       "gridRows": 2,
       "levelName": "Level 1",
@@ -11,7 +11,7 @@
     },
     {
       "levelNumber": 2,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (2).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level2.jpg",
       "gridColumns": 2,
       "gridRows": 2,
       "levelName": "Level 2",
@@ -19,7 +19,7 @@
     },
     {
       "levelNumber": 3,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (3).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level3.jpg",
       "gridColumns": 2,
       "gridRows": 3,
       "levelName": "Level 3",
@@ -27,7 +27,7 @@
     },
      {
       "levelNumber": 4,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (4).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level4.jpg",
       "gridColumns": 3,
       "gridRows": 3,
       "levelName": "Level 4",
@@ -35,7 +35,7 @@
     },
      {
       "levelNumber": 5,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (5).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level5.jpg",
       "gridColumns": 3,
       "gridRows": 4,
       "levelName": "Level 5",
@@ -43,7 +43,7 @@
     },
     {
       "levelNumber": 6,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (6).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level6.jpg",
       "gridColumns": 3,
       "gridRows": 5,
       "levelName": "Level 6",
@@ -51,7 +51,7 @@
     },
      {
       "levelNumber": 7,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (7).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level7.jpg",
       "gridColumns": 3,
       "gridRows": 5,
       "levelName": "Level 7",
@@ -59,7 +59,7 @@
     },
      {
       "levelNumber": 8,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (8).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level8.jpg",
       "gridColumns": 3,
       "gridRows": 5,
       "levelName": "Level 8",
@@ -67,7 +67,7 @@
     },
    {
       "levelNumber": 9,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (9).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level9.jpg",
       "gridColumns": 3,
       "gridRows": 5,
       "levelName": "Level 9",
@@ -75,7 +75,7 @@
     },
     {
       "levelNumber": 10,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (10).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level10.jpg",
       "gridColumns": 3,
       "gridRows": 5,
       "levelName": "Level 10",
@@ -83,7 +83,7 @@
     },
     {
       "levelNumber": 11,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (11).jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level11.jpg",
       "gridColumns": 3,
       "gridRows": 5,
       "levelName": "Level 11",
@@ -296,8 +296,183 @@
       "gridRows": 5,
       "levelName": "Level 37",
       "pieceCount": 15
+    },
+    {
+      "levelNumber": 38,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (38).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 38",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 39,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (39).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 39",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 40,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (40).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 40",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 41,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (41).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 41",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 42,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (42).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 42",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 43,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (43).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 43",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 44,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (44).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 44",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 45,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (45).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 45",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 46,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (46).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 46",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 47,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (47).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 47",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 48,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (48).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 48",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 49,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (49).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 49",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 50,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (50).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 50",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 51,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (51).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 51",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 52,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (52).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 52",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 53,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (53).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 53",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 54,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (54).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 54",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 55,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (55).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 55",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 56,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (56).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 56",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 57,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (57).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 57",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 58,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (58).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 58",
+      "pieceCount": 15
+    },
+    {
+      "levelNumber": 59,
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (59).jpg",
+      "gridColumns": 3,
+      "gridRows": 5,
+      "levelName": "Level 59",
+      "pieceCount": 15
     }
   ]
 }
-
 
