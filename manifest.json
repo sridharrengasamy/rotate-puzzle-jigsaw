@@ -19,7 +19,7 @@
     },
     {
       "levelNumber": 3,
-      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (3).jpg.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (3).jpg",
       "gridColumns": 2,
       "gridRows": 3,
       "levelName": "Level 3",
