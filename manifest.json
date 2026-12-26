@@ -468,7 +468,7 @@
     {
       "levelNumber": 59,
       "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (59).jpg",
-      "gridColumns": 3,
+      "gridColumns": 4,
       "gridRows": 5,
       "levelName": "Level 59",
       "pieceCount": 15
