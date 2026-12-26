@@ -20,7 +20,7 @@
     {
       "levelNumber": 3,
       "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (3).jpg",
-      "gridColumns": 2,
+      "gridColumns": 3,
       "gridRows": 3,
       "levelName": "Level 3",
       "pieceCount": 6
@@ -29,7 +29,7 @@
       "levelNumber": 4,
       "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (4).jpg",
       "gridColumns": 3,
-      "gridRows": 3,
+      "gridRows": 4,
       "levelName": "Level 4",
       "pieceCount": 9
     },
@@ -37,7 +37,7 @@
       "levelNumber": 5,
       "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (5).jpg",
       "gridColumns": 3,
-      "gridRows": 4,
+      "gridRows": 5,
       "levelName": "Level 5",
       "pieceCount": 12
     },
@@ -52,7 +52,7 @@
      {
       "levelNumber": 7,
       "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (7).jpg",
-      "gridColumns": 3,
+      "gridColumns": 4,
       "gridRows": 5,
       "levelName": "Level 7",
       "pieceCount": 15
@@ -116,7 +116,7 @@
     {
       "levelNumber": 15,
       "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (15).jpg",
-      "gridColumns": 3,
+      "gridColumns": 4,
       "gridRows": 5,
       "levelName": "Level 15",
       "pieceCount": 15
