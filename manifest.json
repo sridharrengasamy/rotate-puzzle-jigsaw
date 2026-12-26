@@ -486,15 +486,15 @@
       "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (61).jpg",
       "gridColumns": 4,
       "gridRows": 4,
-      "levelName": "Level 51",
-      "pieceCount": 15
+      "levelName": "Level 61",
+      "pieceCount": 16
     },
     {
       "levelNumber": 62,
       "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (62).jpg",
       "gridColumns": 2,
       "gridRows": 2,
-      "levelName": "Level 2",
+      "levelName": "Level 62",
       "pieceCount": 4
     },
     {
