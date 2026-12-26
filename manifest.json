@@ -471,7 +471,7 @@
       "gridColumns": 4,
       "gridRows": 5,
       "levelName": "Level 59",
-      "pieceCount": 15
+      "pieceCount": 20
     },
     {
       "levelNumber": 60,
@@ -492,10 +492,10 @@
     {
       "levelNumber": 62,
       "imageUrl": "https://raw.githubusercontent.com/sridharrengasamy/rotate-puzzle-jigsaw/main/level (62).jpg",
-      "gridColumns": 2,
-      "gridRows": 2,
+      "gridColumns": 4,
+      "gridRows": 4,
       "levelName": "Level 62",
-      "pieceCount": 4
+      "pieceCount": 16
     },
     {
       "levelNumber": 63,
